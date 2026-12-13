@@ -1,0 +1,8 @@
+status,status_category,total_requests,percentage
+200,Success,3095771,89.56
+304,Redirection,266773,7.72
+302,Redirection,72973,2.11
+404,Client Error,20725,0.60
+403,Client Error,225,0.01
+500,Server Error,65,0.00
+501,Server Error,41,0.00
